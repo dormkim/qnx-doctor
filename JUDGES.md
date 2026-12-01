@@ -148,6 +148,8 @@ These need Python 3.10+ and nothing else (no SDP, no QEMU, no key, no package to
   The output is `bench/sealed_v6_1123/run_1123/score.md`. The arm printed as `ai` is the one this page calls ours.
 - Unit tests (wait graph, structure check, scorer, verdicts): `python3 -m unittest discover tests/unit`. It ends with
   `OK`; the tests that need the `anthropic` package are reported as skipped when it is not installed.
+  The suite is checked on Linux with `anthropic` 2.x (315 tests, `OK`). On macOS, which has no `flock` or `setsid`,
+  with `anthropic` 0.39, 10 tests fail as expected (7 runner tests, 3 SDK tests); this is the environment, not the code.
 - Read-only analysis of a recorded `pidin` capture: `python3 -m qnx_doctor.cli hang --pidin tests/unit/fixtures/pidin_dl2_1115.txt`.
   It prints `DEADLOCK:` with the two processes of the cycle and exits with status 3, which means "a hang was named"
   (0 means none).
