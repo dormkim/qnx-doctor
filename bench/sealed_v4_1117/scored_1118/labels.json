@@ -1,5 +1,5 @@
 {
- "_note": "qnx-doctor 소스·프롬프트·결과를 안 보고 작성; 결과에 맞춰 수정하지 않음. (authored blind to the doctor's code, prompts, and scores; never tuned to match run results.)",
+ "_note": "Authored blind to the doctor's code, prompts, and scores; never tuned to match run results.",
  "D01": {
   "kind": "healthy",
   "category": "two-process request/reply",

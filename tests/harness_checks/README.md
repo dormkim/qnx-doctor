@@ -6,7 +6,7 @@ never scored. Run one with `python3 bench/harness_check.py tests/harness_checks/
 - `tt01`: kernel timeouts must survive the qd_trace wrappers. `waiter` arms a RECEIVE timeout on a channel nobody
   sends to; `cli` arms a SEND timeout on a raw channel (`ChannelCreate`, side-channel `ConnectAttach`) that nobody ever receives on. Both loops must keep ticking (each call
   times out and the loop goes on). Before the 2026-11-17 fix the wrappers made kernel calls of their own before the
-  real call, which used up the timeout (found while analysing sealed v3 q10; docs/분석_sealed3_1117.md).
+  real call, which used up the timeout (found while analysing sealed v3 q10; docs/analysis_sealed3_1117.md).
 
 - `lp01`: a slow server, not a lost reply (liveness by progress, 2026-11-17). `late` keeps each request and answers it
   on the next timer pulse; `asker` sends in a loop. Every snapshot shows asker REPLY-blocked on a server waiting in

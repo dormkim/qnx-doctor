@@ -1,6 +1,6 @@
 """Liveness by progress: did each loop's TICK count grow between two counts of the same boot (snap.c TICKS, TICKS2)?
 
-Why (2026-11-17, before sealed v4; docs/분석_sealed3_1117.md J1): the judge used to decide from thread states only,
+Why (2026-11-17, before sealed v4; docs/analysis_sealed3_1117.md J1): the judge used to decide from thread states only,
 and `healthy` was «no finding and TICK total > 0». Two v3 failures came from that one root:
   - a server that answers on every timer pulse: its client is REPLY-blocked on a RECEIVE-blocked server in all three
     snapshots (looks like a lost reply) while the client keeps ticking -> was called missing_reply (v3 q19);

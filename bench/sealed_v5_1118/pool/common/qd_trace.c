@@ -43,7 +43,7 @@ static struct qdt_rec qdt[QDT_MAX];
 static int qdt_n;
 static pthread_mutex_t qdt_mx = PTHREAD_MUTEX_INITIALIZER;
 
-/* Kernel timeouts (2026-11-17, sealed v3 q10/q16; docs/분석_sealed3_1117.md): TimerTimeout() arms a timeout for the
+/* Kernel timeouts (2026-11-17, sealed v3 q10/q16; docs/analysis_sealed3_1117.md): TimerTimeout() arms a timeout for the
  * NEXT kernel call only. The wrappers below make kernel calls of their own before the real one (ConnectServerInfo,
  * MsgInfo, and open/write of /dev/shmem/qdm.<pid> when a count is flushed), so a program's
  * `TimerTimeout(...); MsgSend(...)` could lose its timeout to the recorder and block forever. On v3 q10 that most likely

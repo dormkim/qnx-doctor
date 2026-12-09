@@ -4,7 +4,7 @@
 # with the builtin `kill`, because /var and /tmp are on the disk and a hog above the disk driver's priority would
 # stall loading it (see snap.c; harness fix 2026-11-16, labels unchanged).
 s=$1
-# /tmp in RAM (harness fix 2026-11-17, before sealed v4; docs/분석_sealed3_1117.md §4): a procnto link over the disk
+# /tmp in RAM (harness fix 2026-11-17, before sealed v4; docs/analysis_sealed3_1117.md §4): a procnto link over the disk
 # directory, so TICK logs, *.id files and the observer's reads of them never wait for the disk driver (devb-eide,
 # priority 21) under a CPU load above 21: a loop blocks on its message peer, not on writing its log. The second TICK
 # count that the reproducibility check needs now comes from this same observer (snap.c TICKS2), not from a second

@@ -87,7 +87,7 @@ a torn read just fails `fscanf != 2` and retries). Verified live, single-core: t
 now forms the textbook inversion and the tool judges it `priority_chain` —
 `hiclient prio 30 REPLY-blocked on lowfix_srv READY at prio 12 while hog prio 20 is runnable`.
 
-**v4 is not re-scored.** It stands as the scored-once record; `scored_1118/` and `결과_1118.md` are unchanged.
+**v4 is not re-scored.** It stands as the scored-once record; `scored_1118/` and `RESULT_1118.md` are unchanged.
 The canonical qd.h edit changes the `common` tree hash above (post-seal, documented here). The clean
 re-measurement of the provable-inversion detector happens on a **fresh sealed set (v5)** with its own sealed
 copy of `common` (so later harness edits cannot disturb its seal). Detector code (`waitgraph.inversions`) is

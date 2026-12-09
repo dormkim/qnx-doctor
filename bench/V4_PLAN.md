@@ -1,7 +1,7 @@
 # Sealed set v4: plan (written 2026-11-17, before the set exists)
 
 v4 is where the fixes made after v3 are measured, and the only place. v3 is not rerun or rescored with them
-(docs/분석_sealed3_1117.md §0). This plan is fixed now so that the set is not shaped by what the fixes need.
+(docs/analysis_sealed3_1117.md §0). This plan is fixed now so that the set is not shaped by what the fixes need.
 
 ## What v4 has to answer
 

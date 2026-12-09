@@ -333,7 +333,7 @@ was incomplete. `runs/` is ignored but two files in it are committed, with 15 mo
 `runs/sealed_ai-only_1115.jsonl` lines 2, 5, 8 and 11 (9 entries) and `runs/sealed_ai_1115.jsonl` lines 2, 5, 8 and
 11 (6 entries). None of the 20 uses a dangerous option or leaves the roots intended then. The untracked records in
 main's `runs/` (40 files, 29 entries, duplicates possible) show none either. Those two committed files also carry
-`/home/...` paths: clean them before the repository is public.
+home-directory paths: clean them before the repository is public.
 
 **Edits.** All 219 recorded actions of v3 to v5: none has a suspicious include, incbin, environment or record path.
 A run that crashed before writing its row would not be in these records.

@@ -279,7 +279,7 @@ class RealSdk(Base):
         ok = {"id": "m", "type": "message", "role": "assistant", "model": "fake", "stop_reason": "end_turn",
               "stop_sequence": None, "usage": {"input_tokens": 10, "output_tokens": 20},
               "content": [{"type": "thinking", "thinking": "t" * 500, "signature": "s" * 3000},
-                          {"type": "text", "text": "한글과 \"따옴표\"\n" * 50}]}
+                          {"type": "text", "text": "English text with “curly quotes” and \"straight quotes\"\n" * 50}]}
         c, seen = self.serve([(200, ok)])
         first = budget.create(c, **KW)
         kw = {**KW, "messages": KW["messages"] + [{"role": "assistant", "content": first.content}, {"role": "user", "content": "next"}]}

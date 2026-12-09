@@ -20,7 +20,7 @@
  * The same day: two more pidin snapshots follow a moment later (PIDIN2, PIDIN3); waitgraph.judge counts a chain or a
  * missing reply only if it is in all three. The first snapshot and the TICK counts are taken as before.
  *
- * TICKS2 (2026-11-17, before sealed v4; docs/분석_sealed3_1117.md J1/H2): after PIDIN3 and a short wait the TICK
+ * TICKS2 (2026-11-17, before sealed v4; docs/analysis_sealed3_1117.md J1/H2): after PIDIN3 and a short wait the TICK
  * lines are counted again, in the same boot. A state snapshot alone cannot tell a server that answers on every timer
  * pulse (client REPLY-blocked in all three looks, loop still running) from a lost reply, nor a loop that spins on the
  * CPU from a healthy one; the judge now asks «did the count grow». /tmp is a RAM link (check.sh), so this count does
